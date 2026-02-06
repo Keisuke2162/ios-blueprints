@@ -1,0 +1,36 @@
+name: CleanMultiModule
+options:
+  bundleIdPrefix: com.blueprints
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: true
+
+packages:
+  Domain:
+    path: Packages/Domain
+  Infra:
+    path: Packages/Infra
+  UseCase:
+    path: Packages/UseCase
+
+targets:
+  CleanMultiModule:
+    type: application
+    platform: iOS
+    sources:
+      - path: AppTarget
+    dependencies:
+      - package: Domain
+      - package: Infra
+      - package: UseCase
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.blueprints.cleanmultimodule
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: true
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait"

@@ -1,0 +1,370 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1EE949D717D45D1525E07013 /* PostListInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DCF1765B7E4504B865D1693 /* PostListInteractor.swift */; };
+		70682D7B180F94F21DF22C3B /* Post.swift in Sources */ = {isa = PBXBuildFile; fileRef = A948047675109EAAD78FEA23 /* Post.swift */; };
+		72145EBAA115E2B307FC2D33 /* PostListRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E88E3FC37035C281D7B935A0 /* PostListRouter.swift */; };
+		952C454A0E7663EAD19DF868 /* PostListContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = F521A724C9E73F587137A0AB /* PostListContract.swift */; };
+		98A45EB26393AE16CA375DAF /* PostListPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B9CBD974EBF1F2D086C03C2 /* PostListPresenter.swift */; };
+		B028F08ECB5F018F3DF44767 /* PostListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD3A5B78A3CC60733CDDC73D /* PostListView.swift */; };
+		CB31204F33D08D283348B08D /* MockPostListPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2336738B60FAFB1ACD0307C0 /* MockPostListPresenter.swift */; };
+		D3E7037F8C49945E595DAA69 /* VIPERStandardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FA41682F21C9ACA77DA923C /* VIPERStandardApp.swift */; };
+		F21C18928F83ED9A15181764 /* Networking.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86224F57E000BB4B6475DC16 /* Networking.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0DCF1765B7E4504B865D1693 /* PostListInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostListInteractor.swift; sourceTree = "<group>"; };
+		1B9CBD974EBF1F2D086C03C2 /* PostListPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostListPresenter.swift; sourceTree = "<group>"; };
+		2336738B60FAFB1ACD0307C0 /* MockPostListPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockPostListPresenter.swift; sourceTree = "<group>"; };
+		6FA41682F21C9ACA77DA923C /* VIPERStandardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VIPERStandardApp.swift; sourceTree = "<group>"; };
+		86224F57E000BB4B6475DC16 /* Networking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Networking.swift; sourceTree = "<group>"; };
+		A948047675109EAAD78FEA23 /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
+		AD3A5B78A3CC60733CDDC73D /* PostListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostListView.swift; sourceTree = "<group>"; };
+		C8DFA43C4C8219ACF01EFBBA /* VIPERStandard.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = VIPERStandard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E88E3FC37035C281D7B935A0 /* PostListRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostListRouter.swift; sourceTree = "<group>"; };
+		F521A724C9E73F587137A0AB /* PostListContract.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostListContract.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0999F95076369A7D5F6AAB08 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C8DFA43C4C8219ACF01EFBBA /* VIPERStandard.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		23ABF313871FB3488FFB0A75 /* VIPERApp */ = {
+			isa = PBXGroup;
+			children = (
+				B280A3B6D3177EB62C2B320F /* App */,
+				51FABCD40CDEBD8F9CAC3002 /* Entity */,
+				917AC159B2519C89A367999C /* Modules */,
+				99E74D0046A220B9B989DB6C /* Networking */,
+				2FFF05FCC8150150D6A9105C /* Preview */,
+			);
+			path = VIPERApp;
+			sourceTree = "<group>";
+		};
+		2FFF05FCC8150150D6A9105C /* Preview */ = {
+			isa = PBXGroup;
+			children = (
+				2336738B60FAFB1ACD0307C0 /* MockPostListPresenter.swift */,
+			);
+			path = Preview;
+			sourceTree = "<group>";
+		};
+		51FABCD40CDEBD8F9CAC3002 /* Entity */ = {
+			isa = PBXGroup;
+			children = (
+				A948047675109EAAD78FEA23 /* Post.swift */,
+			);
+			path = Entity;
+			sourceTree = "<group>";
+		};
+		917AC159B2519C89A367999C /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				FA99C1C1F783846078FCFC81 /* PostList */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		99E74D0046A220B9B989DB6C /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				86224F57E000BB4B6475DC16 /* Networking.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		B280A3B6D3177EB62C2B320F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6FA41682F21C9ACA77DA923C /* VIPERStandardApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FA99C1C1F783846078FCFC81 /* PostList */ = {
+			isa = PBXGroup;
+			children = (
+				F521A724C9E73F587137A0AB /* PostListContract.swift */,
+				0DCF1765B7E4504B865D1693 /* PostListInteractor.swift */,
+				1B9CBD974EBF1F2D086C03C2 /* PostListPresenter.swift */,
+				E88E3FC37035C281D7B935A0 /* PostListRouter.swift */,
+				AD3A5B78A3CC60733CDDC73D /* PostListView.swift */,
+			);
+			path = PostList;
+			sourceTree = "<group>";
+		};
+		FAB5A9AF722562D1850BFDA2 = {
+			isa = PBXGroup;
+			children = (
+				23ABF313871FB3488FFB0A75 /* VIPERApp */,
+				0999F95076369A7D5F6AAB08 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AB18B9EF552D67B3981A9B11 /* VIPERStandard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1942C43FB3AA1B51016B9D54 /* Build configuration list for PBXNativeTarget "VIPERStandard" */;
+			buildPhases = (
+				4824A5056E446F764D44316F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VIPERStandard;
+			packageProductDependencies = (
+			);
+			productName = VIPERStandard;
+			productReference = C8DFA43C4C8219ACF01EFBBA /* VIPERStandard.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CA5417E0DD123702CCCE20C4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 90AE5EF0F2731B4B258A5B6E /* Build configuration list for PBXProject "VIPERStandard" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FAB5A9AF722562D1850BFDA2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AB18B9EF552D67B3981A9B11 /* VIPERStandard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4824A5056E446F764D44316F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB31204F33D08D283348B08D /* MockPostListPresenter.swift in Sources */,
+				F21C18928F83ED9A15181764 /* Networking.swift in Sources */,
+				70682D7B180F94F21DF22C3B /* Post.swift in Sources */,
+				952C454A0E7663EAD19DF868 /* PostListContract.swift in Sources */,
+				1EE949D717D45D1525E07013 /* PostListInteractor.swift in Sources */,
+				98A45EB26393AE16CA375DAF /* PostListPresenter.swift in Sources */,
+				72145EBAA115E2B307FC2D33 /* PostListRouter.swift in Sources */,
+				B028F08ECB5F018F3DF44767 /* PostListView.swift in Sources */,
+				D3E7037F8C49945E595DAA69 /* VIPERStandardApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0CEF6C23F0CB8F0A336F13E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		195DB1D2DE165ACE1A1B12C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blueprints.viperstandard;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		570B25C1174C3D4E82EF92EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blueprints.viperstandard;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A215E7DE1DD37EC4CC87CEF4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1942C43FB3AA1B51016B9D54 /* Build configuration list for PBXNativeTarget "VIPERStandard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				195DB1D2DE165ACE1A1B12C0 /* Debug */,
+				570B25C1174C3D4E82EF92EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		90AE5EF0F2731B4B258A5B6E /* Build configuration list for PBXProject "VIPERStandard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CEF6C23F0CB8F0A336F13E3 /* Debug */,
+				A215E7DE1DD37EC4CC87CEF4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CA5417E0DD123702CCCE20C4 /* Project object */;
+}

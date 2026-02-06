@@ -1,0 +1,30 @@
+name: TCAStandard
+options:
+  bundleIdPrefix: com.blueprints
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: true
+
+packages:
+  FeaturePost:
+    path: Packages/FeaturePost
+
+targets:
+  TCAStandard:
+    type: application
+    platform: iOS
+    sources:
+      - path: AppTarget
+    dependencies:
+      - package: FeaturePost
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.blueprints.tcastandard
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: true
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait"

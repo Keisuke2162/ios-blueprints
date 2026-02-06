@@ -1,0 +1,183 @@
+# =============================================================================
+# SwiftLint Configuration — ios-blueprints 共通設定
+# =============================================================================
+# 業務レベルの厳格な品質基準を適用する。
+# 各プロジェクトでこのファイルをコピーまたはシンボリックリンクして使用すること。
+
+# ---------------------------------------------------------------------------
+# 除外パス
+# ---------------------------------------------------------------------------
+excluded:
+  - Pods
+  - Carthage
+  - .build
+  - DerivedData
+  - "*.generated.swift"
+  - Packages
+
+# ---------------------------------------------------------------------------
+# 有効にするオプトインルール
+# ---------------------------------------------------------------------------
+opt_in_rules:
+  # --- 安全性 ---
+  - force_unwrapping                # force unwrap (!) を禁止
+  - force_cast                      # force cast (as!) を禁止
+  - implicitly_unwrapped_optional   # 暗黙アンラップオプショナルを禁止
+
+  # --- コードスタイル ---
+  - closure_spacing                 # クロージャ内のスペースを統一
+  - collection_alignment            # コレクションリテラルの整列
+  - contains_over_filter_count      # filter().count より contains を優先
+  - contains_over_filter_is_empty   # filter().isEmpty より contains を優先
+  - contains_over_first_not_nil     # first(where:) != nil より contains を優先
+  - discouraged_optional_boolean    # Bool? を非推奨
+  - empty_collection_literal        # 空コレクションはリテラルで初期化
+  - empty_count                     # .count == 0 より .isEmpty を使用
+  - empty_string                    # "" 比較より .isEmpty を使用
+  - enum_case_associated_values_count # enum の associated values 数を制限
+  - explicit_init                   # .init() の明示呼び出しを禁止
+  - fatal_error_message             # fatalError にメッセージ必須
+  - first_where                     # filter().first より first(where:) を優先
+  - last_where                      # filter().last より last(where:) を優先
+  - lower_acl_than_parent           # 親よりアクセスレベルが低いメンバー
+  - modifier_order                  # 修飾子の順序を統一
+  - multiline_arguments             # 複数行引数のフォーマット
+  - multiline_parameters            # 複数行パラメータのフォーマット
+  - operator_usage_whitespace       # 演算子周りのスペース
+  - overridden_super_call           # super 呼び出し忘れ防止
+  - pattern_matching_keywords       # パターンマッチのキーワード配置
+  - prefer_self_in_static_references # static 内で Self を優先
+  - prefer_self_type_over_type_of_self # type(of: self) より Self を優先
+  - private_action                  # @IBAction は private に
+  - private_outlet                  # @IBOutlet は private に
+  - redundant_nil_coalescing        # 冗長な ?? nil を検出
+  - redundant_type_annotation       # 冗長な型アノテーションを検出
+  - sorted_first_last               # sorted().first より min() を優先
+  - toggle_bool                     # !flag より flag.toggle() を優先
+  - trailing_closure                # trailing closure 構文を推奨
+  - unneeded_parentheses_in_closure_argument # クロージャ引数の不要な括弧
+  - unowned_variable_capture        # unowned キャプチャに注意
+  - vertical_parameter_alignment_on_call # 呼び出し時パラメータの縦揃え
+  - yoda_condition                  # Yoda 記法を禁止
+
+# ---------------------------------------------------------------------------
+# 無効にするデフォルトルール
+# ---------------------------------------------------------------------------
+disabled_rules:
+  - todo                            # TODO コメントは開発中に許可
+  - trailing_comma                  # trailing comma は許可（差分の可読性）
+
+# ---------------------------------------------------------------------------
+# ルール別設定
+# ---------------------------------------------------------------------------
+
+# 1行あたりの文字数
+line_length:
+  warning: 120
+  error: 160
+  ignores_comments: true
+  ignores_urls: true
+  ignores_interpolated_strings: true
+
+# ファイルの行数
+file_length:
+  warning: 400
+  error: 600
+  ignore_comment_only_lines: true
+
+# 型の本体行数
+type_body_length:
+  warning: 250
+  error: 400
+
+# 関数の本体行数
+function_body_length:
+  warning: 40
+  error: 80
+
+# 関数のパラメータ数
+function_parameter_count:
+  warning: 5
+  error: 8
+
+# 型名の長さ
+type_name:
+  min_length:
+    warning: 3
+    error: 2
+  max_length:
+    warning: 50
+    error: 60
+  allowed_symbols: []
+  validates_start_with_lowercase: error
+
+# 識別子名の長さ
+identifier_name:
+  min_length:
+    warning: 2
+    error: 1
+  max_length:
+    warning: 50
+    error: 60
+  excluded:
+    - id
+    - ok
+    - x
+    - y
+    - i
+    - j
+    - to
+    - at
+  allowed_symbols:
+    - _
+  validates_start_with_lowercase: error
+
+# ネストの深さ
+nesting:
+  type_level:
+    warning: 2
+    error: 3
+  function_level:
+    warning: 3
+    error: 5
+
+# Cyclomatic Complexity
+cyclomatic_complexity:
+  warning: 10
+  error: 15
+  ignores_case_statements: true
+
+# Large Tuple
+large_tuple:
+  warning: 3
+  error: 4
+
+# enum の associated values 数
+enum_case_associated_values_count:
+  warning: 5
+  error: 7
+
+# カスタムルール
+custom_rules:
+  # print 文の禁止（Logger を使用すること）
+  no_print_statement:
+    name: "No print()"
+    regex: "\\bprint\\s*\\("
+    message: "print() は使用禁止。os.Logger または統一ロガーを使用してください。"
+    severity: warning
+    match_kinds:
+      - identifier
+
+  # NSLog の禁止
+  no_nslog:
+    name: "No NSLog"
+    regex: "\\bNSLog\\s*\\("
+    message: "NSLog は使用禁止。os.Logger または統一ロガーを使用してください。"
+    severity: warning
+    match_kinds:
+      - identifier
+
+# ---------------------------------------------------------------------------
+# レポーター
+# ---------------------------------------------------------------------------
+reporter: xcode
